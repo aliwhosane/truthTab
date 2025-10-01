@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TruthTab</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <header class="popup-header">
+            <h1 class="popup-title">TruthTab</h1>
+            <p class="popup-subtitle">AI-powered fact checking</p>
+        </header>
+
+        <main class="popup-content">
+            <div class="status-section">
+                <div class="status-indicator" id="statusIndicator">
+                    <span class="status-dot"></span>
+                    <span class="status-text" id="statusText">Ready</span>
+                </div>
+            </div>
+
+            <div class="actions-section">
+                <button class="primary-button" id="analyzeButton">
+                    Analyze Current Page
+                </button>
+                <button class="secondary-button" id="settingsButton">
+                    Settings
+                </button>
+            </div>
+
+            <div class="info-section">
+                <p class="info-text">
+                    Select text on any webpage to fact-check claims instantly.
+                </p>
+            </div>
+        </main>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

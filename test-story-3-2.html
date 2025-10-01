@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story 3.2 Test - Enhanced Source Display</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .test-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .test-sources {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>Story 3.2 Implementation Test</h1>
+        <p><strong>Enhanced Source Information and Evidence Links</strong></p>
+
+        <h2>✅ Features Implemented:</h2>
+        <ul>
+            <li>✅ Publication date display with relative formatting</li>
+            <li>✅ Bias indicators (Left-Leaning, Center, Right-Leaning, Mixed, Unknown)</li>
+            <li>✅ Source ranking by relevance and credibility (60/40 weight)</li>
+            <li>✅ Collapsible sources section with expand/collapse toggle</li>
+            <li>✅ Enhanced source snippet display with better formatting</li>
+            <li>✅ New tab opening for source links (rel="noopener noreferrer")</li>
+            <li>✅ Support/contradict/neutral indicators with visual icons</li>
+            <li>✅ Visual metric bars for credibility and relevance</li>
+            <li>✅ Source ranking badges (numbered 1-7)</li>
+            <li>✅ Improved accessibility with ARIA attributes</li>
+        </ul>
+
+        <h2>📋 Story 3.2 Acceptance Criteria Status:</h2>
+        <ol>
+            <li>✅ <strong>Source displays with title, domain, publication date, and bias label</strong><br>
+                <em>Implemented with comprehensive metadata display</em></li>
+
+            <li>✅ <strong>Source links open in new tabs</strong><br>
+                <em>Added target="_blank" rel="noopener noreferrer"</em></li>
+
+            <li>✅ <strong>Sources ranked by relevance and credibility</strong><br>
+                <em>Implemented 60% relevance + 40% credibility scoring</em></li>
+
+            <li>✅ <strong>Bias indicators with consistent visual design</strong><br>
+                <em>Color-coded badges: Blue (Left), Purple (Center), Red (Right), Orange (Mixed), Gray (Unknown)</em></li>
+
+            <li>✅ <strong>Source snippets show relevant excerpts</strong><br>
+                <em>Enhanced with blockquote-style formatting and support indicators</em></li>
+
+            <li>✅ <strong>Sources section is collapsible</strong><br>
+                <em>Toggle button with expand/collapse functionality and smooth animations</em></li>
+
+            <li>✅ <strong>Maximum 5-7 sources displayed</strong><br>
+                <em>Limited to 7 sources maximum with ranking system</em></li>
+        </ol>
+
+        <h2>🎨 Visual Enhancements:</h2>
+        <ul>
+            <li><strong>Source Support Indicators:</strong> ✓ (supports), ✗ (contradicts), • (neutral)</li>
+            <li><strong>Bias Color Coding:</strong> Informative but non-judgmental design</li>
+            <li><strong>Credibility/Relevance Bars:</strong> Visual progress bars instead of just percentages</li>
+            <li><strong>Source Rankings:</strong> Numbered badges (1-7) showing source quality order</li>
+            <li><strong>Publication Dates:</strong> Human-readable relative formatting ("2 days ago", "1 month ago")</li>
+            <li><strong>Dark Mode Support:</strong> Full dark mode compatibility for all new elements</li>
+            <li><strong>Responsive Design:</strong> Mobile-friendly layouts and interactions</li>
+        </ul>
+
+        <h2>🔧 Technical Implementation:</h2>
+        <ul>
+            <li><strong>Enhanced FactCheckSource Interface:</strong> Added publishedDate, bias, supportsClaim fields</li>
+            <li><strong>Smart Source Sorting:</strong> Combined relevance/credibility scoring algorithm</li>
+            <li><strong>Collapsible UI:</strong> Smooth CSS transitions with ARIA accessibility</li>
+            <li><strong>Event Handling:</strong> Click and keyboard navigation support</li>
+            <li><strong>Security:</strong> rel="noopener noreferrer" for external links</li>
+        </ul>
+
+        <div class="test-sources">
+            <h3>📊 Test Data Structure</h3>
+            <pre>
+{
+  title: "Source Title",
+  url: "https://example.com/article",
+  domain: "example.com",
+  credibility: 0.85,
+  relevance: 0.92,
+  excerpt: "Relevant excerpt that supports or contradicts the claim...",
+  publishedDate: "2025-01-27T10:30:00Z",
+  bias: "Center" | "Left-Leaning" | "Right-Leaning" | "Mixed" | "Unknown",
+  supportsClaim: true | false | undefined
+}
+            </pre>
+        </div>
+    </div>
+</body>
+</html>
